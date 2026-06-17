@@ -1,0 +1,6 @@
+{
+  "name": "Tank Dip & Volume Calibrator",
+  "description": "High-precision calibration chart generator for horizontal and vertical cylindrical tanks with dished ends. Produces dip/volume lookup tables in 100-liter increments, shows real-time interactive SVG visualizers, and exports results to CSV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
